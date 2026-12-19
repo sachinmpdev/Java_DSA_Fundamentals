@@ -8,6 +8,6 @@ public class FindDuplicateElements{
                     System.out.println("Duplicate = " + arr[i]);
                 }
             }
-        }
+        }Find Duplicate Elements
     }
 }
